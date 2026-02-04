@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: all;
+  root: ":root";
+}
+
+/* History calendar: pill-taken day indicator (dot on the day button) */
+.rdp-day_pill_taken .rdp-day_button {
+  position: relative;
+  overflow: visible;
+}
+.rdp-day_pill_taken .rdp-day_button::after {
+  content: "";
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: oklch(var(--er, 0.55 0.22 25));
+  pointer-events: none;
+}
